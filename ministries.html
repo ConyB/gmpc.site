@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ministries | Global Missionary Pentecostal Church</title>
+  <meta name="description" content="Explore the various ministries at GMPC — Youth, Women, Men, Children, Worship, and Outreach programs.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Extra ministry page styles */
+    .ministry-hero-icon {
+      width: 80px; height: 80px;
+      background: var(--gold-pale);
+      border-radius: var(--radius-md);
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 28px;
+      color: var(--navy);
+      transition: var(--transition);
+    }
+    .ministry-full-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--border);
+      transition: var(--transition);
+    }
+    .ministry-full-card:hover {
+      box-shadow: var(--shadow-lg);
+      border-color: rgba(201,168,76,.25);
+      transform: translateY(-6px);
+    }
+    .ministry-full-card:hover .ministry-hero-icon {
+      background: var(--navy);
+      color: var(--gold);
+    }
+    .ministry-card-img {
+      width: 100%;
+      aspect-ratio: 16/8;
+      overflow: hidden;
+    }
+    .ministry-card-body { padding: 36px 32px; }
+    .ministry-card-body h3 { color: var(--navy); margin-bottom: 12px; font-size: 1.5rem; }
+    .ministry-card-body p { color: var(--text-mid); margin-bottom: 20px; font-size: .95rem; }
+    .ministry-list { list-style: none; padding: 0; margin-bottom: 28px; }
+    .ministry-list li {
+      display: flex; align-items: flex-start; gap: 10px;
+      font-size: .9rem; color: var(--text-mid);
+      margin-bottom: 10px;
+    }
+    .ministry-list li i { color: var(--gold); flex-shrink: 0; margin-top: 3px; }
+    .get-involved-box {
+      background: linear-gradient(135deg, var(--navy), var(--navy-light));
+      border-radius: var(--radius-md);
+      padding: 32px;
+      color: var(--white);
+      text-align: center;
+    }
+    .get-involved-box h5 { color: var(--gold); margin-bottom: 8px; }
+    .get-involved-box p { color: rgba(255,255,255,.65); font-size: .9rem; margin-bottom: 18px; }
+  </style>
+</head>
+<body>
+
+<div id="pageTransition" class="page-transition"></div>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <div class="navbar-logo-icon"><i data-lucide="cross" width="22" height="22"></i></div>
+      <div>
+        <div class="brand-text-top">GMPC</div>
+        <div class="brand-text-sub">Global Missionary Pentecostal</div>
+      </div>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="toggler-bar"></span>
+      <span class="toggler-bar"></span>
+      <span class="toggler-bar"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="ministries.html">Ministries</a></li>
+        <li class="nav-item"><a class="nav-link" href="sermons.html">Sermons</a></li>
+        <li class="nav-item"><a class="nav-link" href="events.html">Events</a></li>
+        <li class="nav-item ms-lg-2">
+          <a class="btn-primary-gold" href="contact.html" style="padding:10px 24px;font-size:.85rem;">Contact Us</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container page-hero-content">
+    <div class="section-label">Serve &amp; Grow</div>
+    <h1 class="mb-3">Our Ministries</h1>
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+        <li class="breadcrumb-item active">Ministries</li>
+      </ol>
+    </nav>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section class="section-pad-sm bg-off-white">
+  <div class="container text-center">
+    <div class="row justify-content-center fade-up">
+      <div class="col-lg-7">
+        <div class="section-label justify-content-center">Find Your Calling</div>
+        <h2 class="section-title">Where Will You Serve?</h2>
+        <p>At GMPC, every believer is a minister. Our ministries provide the space, community, and support you need to discover your gifts, grow in faith, and make an eternal impact. There is a place for you here.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MINISTRY CARDS GRID -->
+<section class="section-pad">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- Youth Ministry -->
+      <div class="col-md-6 fade-up">
+        <div class="ministry-full-card">
+          <div class="ministry-card-img">
+            <div class="placeholder-img" style="min-height:200px;background:linear-gradient(135deg,#c5d8e8,#ddeaf5);">
+              <i data-lucide="zap" width="48" height="48"></i>
+              <span>Youth Ministry</span>
+            </div>
+          </div>
+          <div class="ministry-card-body">
+            <div class="ministry-hero-icon"><i data-lucide="zap" width="36" height="36"></i></div>
+            <h3>Youth Ministry</h3>
+            <p>Our youth ministry, <strong>Fire Generation</strong>, exists to ignite the hearts of young people (ages 13–30) with an unquenchable passion for God. We meet weekly for worship, the Word, and authentic community.</p>
+            <ul class="ministry-list">
+              <li><i data-lucide="check-circle" width="16" height="16"></i> Weekly Friday Youth Night (7 PM)</li>
+              <li><i data-lucide="check-circle" width="16" height="16"></i> Annual Youth Camp &amp; Retreats</li>
+              <li><i data-lucide="check-circle" width="16" height="16"></i> Mentorship &amp; Discipleship Tracks</li>
+              <li><i data-lucide="check-circle" width="16" height="16"></i> Sports, Arts, and Creative Expression</li>
+              <li><i data-lucide="check-circle" width="16" height="16"></i> Career &amp; Leadership Development</li>
+            </ul>
+            <a href="contact.html" class="btn-primary-gold">
+              <i data-lucide="arrow-right" width="16" height="16"></i> Get Involved
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Women's Ministry -->
+      <div class="col-md-6 fade-up delay-1">
+        <div class="ministry-full-card">
+          <div class="ministry-card-img">
+            <div class="placeholder-img" style="min-height:200px;background:linear-gradient(135deg,#e8d5c8,#f5ede5);">
+              <i data-lucide="heart" width="48" height="48"></i>
+              <span>Women's Ministry</span>
+            </div>
+          </div>
+          <div class="ministry-card-body">
+            <div class="ministry-hero-icon"><i data-lucide="heart" width="36" height="36"></i></div>
+            <h3>Women's Ministry</h3>
+            <p><strong>Daughters of Destiny</strong> is a movement of women who are discovering their identity, purpose, and power in Christ. We celebrate every woman — mother, professional, student, and widow — creating safe spaces for healing and growth.</p>
+            <ul class="ministry-list">
+              <li><i data-lucide="check-circle" width="16" height="16"></i> Monthly Women's Fellowship &amp; Brunch</li>
+              <li><i data-lucide="check-circle" width="16" height="16"></i> Annual Ladies' Conference</li>
+              <li><i data-lucide="check-circle" width="16" height="16"></i> Prayer &amp; Fasting Retreats</li>
+              <li><i data-lucide="check-circle" width="16" height="16"></i> Counselling &amp; Support Groups</li>
+              <li><i data-lucide="check-circle" width="16" height="16"></i> Business &amp; Entrepreneurship Training</li>
+            </ul>
+            <a href="contact.html" class="btn-primary-gold">
+              <i data-lucide="arrow-right" width="16" height="16"></i> Get Involved
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Men's Ministry -->
+      <div class="col-md-6 fade-up">
+        <div class="ministry-full-card">
+          <div class="ministry-card-img">
+            <div class="placeholder-img" style="min-height:200px;background:linear-gradient(135deg,#c8cde8,#dde0f5);">
+              <i data-lucide="shield" width="48" height="48"></i>
+              <span>Men's Ministry</span>
+            </div>
+          </div>
+          <div class="ministry-card-body">
+            <div class="ministry-hero-icon"><i data-lucide="shield" width="36" height="36"></i></div>
+            <h3>Men's Ministry</h3>
+            <p><strong>Iron Men</strong> is a community of men committed to standing in their God-given roles as spiritual leaders in their homes, workplaces, and communities. We build brotherhood through accountability, the Word, and shared service.</p>
+            <ul class="ministry-list">
+              <li><i data-lucide="check-circle" width="16" height="16"></i> Monthly Men's Breakfast &amp; Bible Study</li>
+              <li><i data-lucide="check-circle" width="16" height="16"></i> Annual Men's Summit</li>
+              <li><i data-lucide="check-circle" width="16" height="16"></i> Accountability Groups &amp; Mentorship</li>
+              <li><i data-lucide="check-circle" width="16" height="16"></i> Marriage &amp; Family Strengthening</li>
+              <li><i data-lucide="check-circle" width="16" height="16"></i> Community Service Projects</li>
+            </ul>
+            <a href="contact.html" class="btn-primary-gold">
+              <i data-lucide="arrow-right" width="16" height="16"></i> Get Involved
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Outreach -->
+      <div class="col-md-6 fade-up delay-1">
+        <div class="ministry-full-card">
+          <div class="ministry-card-img">
+            <div class="placeholder-img" style="min-height:200px;background:linear-gradient(135deg,#c8e8d8,#ddf5e8);">
+              <i data-lucide="globe" width="48" height="48"></i>
+              <span>Outreach Programs</span>
+            </div>
+          </div>
+          <div class="ministry-card-body">
+            <div class="ministry-hero-icon"><i data-lucide="globe" width="36" height="36"></i></div>
+            <h3>Outreach Programs</h3>
+            <p><strong>GMPC Go!</strong> carries the Gospel beyond the walls of our church. From prison ministry and hospital visits to feeding programmes and national crusades, we are on mission everywhere God sends us.</p>
+            <ul class="ministry-list">
+              <li><i data-lucide="check-circle" width="16" height="16"></i> Street Evangelism (Every Saturday)</li>
+              <li><i data-lucide="check-circle" width="16" height="16"></i> Prison Ministry &amp; Rehabilitation</li>
+              <li><i data-lucide="check-circle" width="16" height="16"></i> School Missions &amp; Campus Outreach</li>
+              <li><i data-lucide="check-circle" width="16" height="16"></i> Community Feeding &amp; Care Programmes</li>
+              <li><i data-lucide="check-circle" width="16" height="16"></i> National &amp; International Crusades</li>
+            </ul>
+            <a href="contact.html" class="btn-primary-gold">
+              <i data-lucide="arrow-right" width="16" height="16"></i> Get Involved
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /row -->
+  </div>
+</section>
+
+<!-- ADDITIONAL MINISTRIES (quick cards) -->
+<section class="section-pad-sm bg-off-white">
+  <div class="container">
+    <div class="text-center mb-5 fade-up">
+      <div class="section-label justify-content-center">More Ways to Connect</div>
+      <h2 class="section-title">Other Ministry Areas</h2>
+    </div>
+    <div class="row g-3">
+      <div class="col-sm-6 col-lg-3 fade-up">
+        <div class="ministry-card" style="padding:28px 24px;">
+          <div class="ministry-icon" style="width:52px;height:52px;"><i data-lucide="music" width="24" height="24"></i></div>
+          <h4 style="font-size:1.1rem;">Worship &amp; Music</h4>
+          <p style="font-size:.88rem;">Passionate worshippers leading the congregation into the presence of God through song and sound.</p>
+          <a href="contact.html" class="btn-outline-gold" style="padding:8px 18px;font-size:.8rem;">Join Team</a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3 fade-up delay-1">
+        <div class="ministry-card" style="padding:28px 24px;">
+          <div class="ministry-icon" style="width:52px;height:52px;"><i data-lucide="baby" width="24" height="24"></i></div>
+          <h4 style="font-size:1.1rem;">Children's Church</h4>
+          <p style="font-size:.88rem;">Nurturing children aged 3–12 in the faith with age-appropriate teaching, games, and prayer.</p>
+          <a href="contact.html" class="btn-outline-gold" style="padding:8px 18px;font-size:.8rem;">Join Team</a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3 fade-up delay-2">
+        <div class="ministry-card" style="padding:28px 24px;">
+          <div class="ministry-icon" style="width:52px;height:52px;"><i data-lucide="video" width="24" height="24"></i></div>
+          <h4 style="font-size:1.1rem;">Media &amp; Broadcast</h4>
+          <p style="font-size:.88rem;">Streaming, recording, and broadcasting the Gospel through digital platforms to reach the nations.</p>
+          <a href="contact.html" class="btn-outline-gold" style="padding:8px 18px;font-size:.8rem;">Join Team</a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3 fade-up delay-3">
+        <div class="ministry-card" style="padding:28px 24px;">
+          <div class="ministry-icon" style="width:52px;height:52px;"><i data-lucide="hand-heart" width="24" height="24"></i></div>
+          <h4 style="font-size:1.1rem;">Ushering &amp; Protocol</h4>
+          <p style="font-size:.88rem;">Serving with excellence and warm hospitality to ensure every guest feels welcomed and honoured.</p>
+          <a href="contact.html" class="btn-outline-gold" style="padding:8px 18px;font-size:.8rem;">Join Team</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="container text-center fade-up">
+    <div class="section-label justify-content-center">Step In</div>
+    <h2 class="mb-3">Your Ministry Awaits</h2>
+    <p class="mb-5 mx-auto" style="max-width:500px;">Every gift is needed. Every heart is valued. Reach out to us today and we will help you find the perfect place to serve.</p>
+    <div class="d-flex flex-wrap justify-content-center gap-3">
+      <a href="contact.html" class="btn-primary-gold">
+        <i data-lucide="send" width="18" height="18"></i> Contact Us
+      </a>
+      <a href="events.html" class="btn-outline-white">
+        <i data-lucide="calendar" width="18" height="18"></i> See Events
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4">
+        <span class="footer-brand">GMPC</span>
+        <p class="footer-tagline">Global Missionary Pentecostal Church — reaching the world with the transforming power of the Gospel of Jesus Christ.</p>
+        <div class="footer-social">
+          <a href="#" class="social-icon" aria-label="Facebook"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" class="social-icon" aria-label="YouTube"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon fill="currentColor" stroke="none" points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg></a>
+          <a href="#" class="social-icon" aria-label="Instagram"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="#" class="social-icon" aria-label="Twitter"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.7 5.5 4.2 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg></a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-2">
+        <div class="footer-heading">Quick Links</div>
+        <ul class="footer-links">
+          <li><a href="index.html"><i data-lucide="chevron-right" width="14" height="14"></i> Home</a></li>
+          <li><a href="about.html"><i data-lucide="chevron-right" width="14" height="14"></i> About Us</a></li>
+          <li><a href="ministries.html"><i data-lucide="chevron-right" width="14" height="14"></i> Ministries</a></li>
+          <li><a href="sermons.html"><i data-lucide="chevron-right" width="14" height="14"></i> Sermons</a></li>
+          <li><a href="events.html"><i data-lucide="chevron-right" width="14" height="14"></i> Events</a></li>
+          <li><a href="contact.html"><i data-lucide="chevron-right" width="14" height="14"></i> Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="footer-heading">Service Times</div>
+        <ul class="footer-links">
+          <li><a href="#"><i data-lucide="clock" width="14" height="14"></i> Sunday: 9:00 AM &amp; 4:00 PM</a></li>
+          <li><a href="#"><i data-lucide="clock" width="14" height="14"></i> Wednesday: 6:30 PM</a></li>
+          <li><a href="#"><i data-lucide="clock" width="14" height="14"></i> Friday: 7:00 PM</a></li>
+        </ul>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="footer-heading">Contact</div>
+        <ul class="footer-links">
+          <li><a href="#"><i data-lucide="map-pin" width="14" height="14"></i> Plot 45, Kampala Road, Kampala</a></li>
+          <li><a href="tel:+256700000000"><i data-lucide="phone" width="14" height="14"></i> +256 700 000 000</a></li>
+          <li><a href="mailto:info@gmpc.org"><i data-lucide="mail" width="14" height="14"></i> info@gmpc.org</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-divider d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+      <p class="footer-copy mb-0">&copy; 2025 Global Missionary Pentecostal Church. All rights reserved.</p>
+      <p class="footer-copy mb-0">Designed with <span style="color:var(--gold);">♥</span> for the Kingdom</p>
+    </div>
+  </div>
+</footer>
+
+<button id="scrollTop" aria-label="Scroll to top"><i data-lucide="chevron-up" width="22" height="22"></i></button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>lucide.createIcons();</script>
+<script src="js/script.js"></script>
+</body>
+</html>

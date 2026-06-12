@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us | Global Missionary Pentecostal Church</title>
+  <meta name="description" content="Get in touch with GMPC — find our location, contact details, and send us a message.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* FAQ accordion tweak */
+    .faq-accordion .accordion-item {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm) !important;
+      margin-bottom: 12px;
+      overflow: hidden;
+    }
+    .faq-accordion .accordion-button {
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: .95rem;
+      color: var(--navy);
+      background: var(--white);
+      padding: 18px 22px;
+      box-shadow: none !important;
+    }
+    .faq-accordion .accordion-button:not(.collapsed) {
+      color: var(--gold);
+      background: var(--off-white);
+    }
+    .faq-accordion .accordion-button::after {
+      filter: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23C9A84C' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+    }
+    .faq-accordion .accordion-body {
+      font-size: .92rem;
+      color: var(--text-mid);
+      padding: 8px 22px 20px;
+      background: var(--off-white);
+      border-top: 1px solid var(--border);
+    }
+    /* Contact info cards */
+    .contact-card {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      padding: 32px 28px;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+      height: 100%;
+    }
+    .contact-card:hover {
+      box-shadow: var(--shadow-md);
+      border-color: rgba(201,168,76,.25);
+      transform: translateY(-4px);
+    }
+    .contact-card-icon {
+      width: 60px; height: 60px;
+      background: var(--gold-pale);
+      border-radius: var(--radius-sm);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--navy);
+      margin-bottom: 20px;
+      transition: var(--transition);
+    }
+    .contact-card:hover .contact-card-icon {
+      background: var(--navy);
+      color: var(--gold);
+    }
+    .contact-card h5 {
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 6px;
+    }
+    .contact-card p { font-size: .92rem; color: var(--text-mid); margin: 0; }
+    .contact-card a { color: var(--navy); font-weight: 500; }
+    .contact-card a:hover { color: var(--gold); }
+  </style>
+</head>
+<body>
+
+<div id="pageTransition" class="page-transition"></div>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <div class="navbar-logo-icon"><i data-lucide="cross" width="22" height="22"></i></div>
+      <div>
+        <div class="brand-text-top">GMPC</div>
+        <div class="brand-text-sub">Global Missionary Pentecostal</div>
+      </div>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="toggler-bar"></span>
+      <span class="toggler-bar"></span>
+      <span class="toggler-bar"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="ministries.html">Ministries</a></li>
+        <li class="nav-item"><a class="nav-link" href="sermons.html">Sermons</a></li>
+        <li class="nav-item"><a class="nav-link" href="events.html">Events</a></li>
+        <li class="nav-item ms-lg-2">
+          <a class="btn-primary-gold" href="contact.html" style="padding:10px 24px;font-size:.85rem;">Contact Us</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container page-hero-content">
+    <div class="section-label">Reach Out</div>
+    <h1 class="mb-3">Contact Us</h1>
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+        <li class="breadcrumb-item active">Contact</li>
+      </ol>
+    </nav>
+  </div>
+</section>
+
+<!-- CONTACT INFO CARDS -->
+<section class="section-pad-sm bg-off-white">
+  <div class="container">
+    <div class="row g-4 justify-content-center">
+      <div class="col-sm-6 col-lg-3 fade-up">
+        <div class="contact-card text-center">
+          <div class="contact-card-icon mx-auto"><i data-lucide="map-pin" width="28" height="28"></i></div>
+          <h5>Our Location</h5>
+          <p>Plot 45, Kampala Road<br>Kampala, Uganda</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3 fade-up delay-1">
+        <div class="contact-card text-center">
+          <div class="contact-card-icon mx-auto"><i data-lucide="phone" width="28" height="28"></i></div>
+          <h5>Call Us</h5>
+          <p>
+            <a href="tel:+256700000000">+256 700 000 000</a><br>
+            <a href="tel:+256712345678">+256 712 345 678</a>
+          </p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3 fade-up delay-2">
+        <div class="contact-card text-center">
+          <div class="contact-card-icon mx-auto"><i data-lucide="mail" width="28" height="28"></i></div>
+          <h5>Email Us</h5>
+          <p>
+            <a href="mailto:info@gmpc.org">info@gmpc.org</a><br>
+            <a href="mailto:pastor@gmpc.org">pastor@gmpc.org</a>
+          </p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3 fade-up delay-3">
+        <div class="contact-card text-center">
+          <div class="contact-card-icon mx-auto"><i data-lucide="clock" width="28" height="28"></i></div>
+          <h5>Office Hours</h5>
+          <p>Mon – Fri: 9:00 AM – 5:00 PM<br>Sat: 10:00 AM – 2:00 PM</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FORM + MAP SECTION -->
+<section class="section-pad">
+  <div class="container">
+    <div class="row g-5 align-items-start">
+
+      <!-- Contact Form -->
+      <div class="col-lg-7 slide-left">
+        <div class="section-label">Send a Message</div>
+        <h2 class="section-title">We'd Love to Hear From You</h2>
+        <p class="mb-5">Whether you have a prayer request, a ministry inquiry, or just want to say hello — we are here. Fill in the form below and our team will get back to you within 24 hours.</p>
+
+        <div class="contact-form">
+          <form id="contactForm" novalidate>
+            <div class="row g-4">
+              <!-- Name -->
+              <div class="col-md-6">
+                <div class="form-group">
+                  <label for="name">Full Name <span style="color:#e03e3e;">*</span></label>
+                  <input type="text" id="name" class="form-control-custom" placeholder="e.g. John Mukasa">
+                  <div class="form-error" id="nameError"></div>
+                </div>
+              </div>
+              <!-- Email -->
+              <div class="col-md-6">
+                <div class="form-group">
+                  <label for="email">Email Address <span style="color:#e03e3e;">*</span></label>
+                  <input type="email" id="email" class="form-control-custom" placeholder="e.g. john@email.com">
+                  <div class="form-error" id="emailError"></div>
+                </div>
+              </div>
+              <!-- Phone -->
+              <div class="col-md-6">
+                <div class="form-group">
+                  <label for="phone">Phone Number</label>
+                  <input type="tel" id="phone" class="form-control-custom" placeholder="e.g. +256 700 000 000">
+                </div>
+              </div>
+              <!-- Subject -->
+              <div class="col-md-6">
+                <div class="form-group">
+                  <label for="subject">Subject <span style="color:#e03e3e;">*</span></label>
+                  <input type="text" id="subject" class="form-control-custom" placeholder="e.g. Prayer Request">
+                  <div class="form-error" id="subjectError"></div>
+                </div>
+              </div>
+              <!-- Category -->
+              <div class="col-12">
+                <div class="form-group">
+                  <label for="category">How Can We Help?</label>
+                  <select id="category" class="form-control-custom">
+                    <option value="" disabled selected>Select a category…</option>
+                    <option value="prayer">Prayer Request</option>
+                    <option value="visit">Plan a Visit</option>
+                    <option value="ministry">Ministry Enquiry</option>
+                    <option value="counselling">Pastoral Counselling</option>
+                    <option value="volunteer">Volunteering</option>
+                    <option value="general">General Enquiry</option>
+                  </select>
+                </div>
+              </div>
+              <!-- Message -->
+              <div class="col-12">
+                <div class="form-group">
+                  <label for="message">Message <span style="color:#e03e3e;">*</span></label>
+                  <textarea id="message" class="form-control-custom" rows="6" placeholder="Share your message, prayer request, or question…"></textarea>
+                  <div class="form-error" id="messageError"></div>
+                </div>
+              </div>
+              <!-- Submit -->
+              <div class="col-12">
+                <button type="submit" class="btn-primary-gold" style="padding:15px 40px;font-size:1rem;">
+                  <i data-lucide="send" width="18" height="18"></i>
+                  Send Message
+                </button>
+                <div class="form-success" id="formSuccess">
+                  <i data-lucide="check-circle" width="16" height="16" style="display:inline;margin-right:6px;"></i>
+                  Thank you! Your message has been received. We'll be in touch within 24 hours.
+                </div>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- Sidebar Info -->
+      <div class="col-lg-5 slide-right delay-1">
+
+        <!-- Visit Info -->
+        <div style="background:var(--navy);border-radius:var(--radius-lg);padding:36px 32px;margin-bottom:28px;">
+          <div class="section-label" style="margin-bottom:20px;">Plan Your Visit</div>
+          <h3 style="color:var(--white);font-size:1.5rem;margin-bottom:16px;">We're Glad You're Coming</h3>
+          <p style="color:rgba(255,255,255,.6);margin-bottom:28px;font-size:.92rem;line-height:1.8;">
+            If you're visiting GMPC for the first time, we want to make your experience unforgettable. Our Welcome Team will be ready to greet you, answer your questions, and help you feel at home.
+          </p>
+
+          <div class="contact-detail">
+            <div class="contact-icon"><i data-lucide="map-pin" width="22" height="22"></i></div>
+            <div>
+              <h6>Address</h6>
+              <p style="color:rgba(255,255,255,.6);">Plot 45, Kampala Road<br>Kampala, Uganda</p>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-icon"><i data-lucide="clock" width="22" height="22"></i></div>
+            <div>
+              <h6>Main Service Times</h6>
+              <p style="color:rgba(255,255,255,.6);">Sunday: 9:00 AM &amp; 4:00 PM<br>Wednesday: 6:30 PM | Friday: 7:00 PM</p>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-icon"><i data-lucide="car" width="22" height="22"></i></div>
+            <div>
+              <h6>Parking</h6>
+              <p style="color:rgba(255,255,255,.6);">Free parking available on church premises. Additional overflow parking nearby.</p>
+            </div>
+          </div>
+          <div class="contact-detail" style="margin-bottom:0;">
+            <div class="contact-icon"><i data-lucide="baby" width="22" height="22"></i></div>
+            <div>
+              <h6>Children</h6>
+              <p style="color:rgba(255,255,255,.6);">Children's Church runs during all Sunday services for ages 3–12.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Social Media -->
+        <div style="background:var(--off-white);border-radius:var(--radius-md);padding:28px 24px;border:1px solid var(--border);">
+          <div class="footer-heading" style="margin-bottom:16px;">Follow Us</div>
+          <p style="font-size:.88rem;color:var(--text-mid);margin-bottom:20px;">Stay connected with our latest sermons, events, and Kingdom news.</p>
+          <div class="d-flex flex-column gap-3">
+            <a href="#" style="display:flex;align-items:center;gap:12px;color:var(--navy);font-weight:500;font-size:.9rem;transition:var(--transition);" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='var(--navy)'">
+              <div style="width:40px;height:40px;background:var(--white);border-radius:10px;display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow-sm);"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:#1877F2;"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></div>
+              @GMPCUganda
+            </a>
+            <a href="#" style="display:flex;align-items:center;gap:12px;color:var(--navy);font-weight:500;font-size:.9rem;transition:var(--transition);" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='var(--navy)'">
+              <div style="width:40px;height:40px;background:var(--white);border-radius:10px;display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow-sm);"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:#FF0000;"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon fill="currentColor" stroke="none" points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg></div>
+              GMPC Official
+            </a>
+            <a href="#" style="display:flex;align-items:center;gap:12px;color:var(--navy);font-weight:500;font-size:.9rem;transition:var(--transition);" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='var(--navy)'">
+              <div style="width:40px;height:40px;background:var(--white);border-radius:10px;display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow-sm);"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:#E4405F;"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div>
+              @gmpc_church
+            </a>
+            <a href="#" style="display:flex;align-items:center;gap:12px;color:var(--navy);font-weight:500;font-size:.9rem;transition:var(--transition);" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='var(--navy)'">
+              <div style="width:40px;height:40px;background:var(--white);border-radius:10px;display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow-sm);"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:#1DA1F2;"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.7 5.5 4.2 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg></div>
+              @GMPCchurch
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- MAP PLACEHOLDER -->
+    <div class="row mt-5 fade-up">
+      <div class="col-12">
+        <div class="section-label">Find Us</div>
+        <h3 class="section-title" style="margin-bottom:24px;">Our Location</h3>
+        <div class="map-placeholder" style="min-height:360px;">
+          <i data-lucide="map" width="64" height="64" style="opacity:.3;"></i>
+          <span>Google Maps — Plot 45, Kampala Road, Kampala, Uganda</span>
+          <p style="font-size:.8rem;color:rgba(11,31,58,.35);max-width:300px;text-align:center;margin:0;">
+            Embed your Google Maps iframe here. The church is located along Kampala Road, easily accessible by boda-boda, taxi, or private vehicle.
+          </p>
+          <a href="https://maps.google.com" target="_blank" class="btn-outline-gold" style="padding:10px 24px;font-size:.85rem;margin-top:8px;">
+            <i data-lucide="external-link" width="15" height="15"></i> Open in Google Maps
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section-pad bg-off-white">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="text-center mb-5 fade-up">
+          <div class="section-label justify-content-center">Quick Answers</div>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-accordion accordion fade-up" id="faqAccordion">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                What time does Sunday service start?
+              </button>
+            </h2>
+            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Our Sunday Morning Worship Service begins at <strong>9:00 AM</strong> and typically ends by 11:30 AM. We also have an Evening Service at <strong>4:00 PM</strong>. Doors open 30 minutes before each service.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                Is there parking available at the church?
+              </button>
+            </h2>
+            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Yes! We have free parking on the church premises. On busy Sundays, we also utilise overflow parking on an adjacent plot. Our parking team will direct you on arrival.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                Is there a programme for children during service?
+              </button>
+            </h2>
+            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Absolutely! Children's Church runs simultaneously with all Sunday services for children aged 3–12. Our trained teachers deliver age-appropriate lessons, songs, and activities in a safe, fun environment.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                How do I join a ministry or small group?
+              </button>
+            </h2>
+            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                You can visit our <a href="ministries.html" style="color:var(--gold);font-weight:600;">Ministries page</a> to learn about each department, or fill in the contact form above specifying your area of interest. A ministry leader will reach out to you personally.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                Can I request a pastoral visit or counselling session?
+              </button>
+            </h2>
+            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Yes, we offer pastoral care and counselling. Please send us a message using the contact form above or call our office during working hours. All sessions are confidential.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6">
+                How can I watch services online?
+              </button>
+            </h2>
+            <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                All our services are livestreamed on our <strong>YouTube channel</strong> and <strong>Facebook page</strong>. Past services are also available on our <a href="sermons.html" style="color:var(--gold);font-weight:600;">Sermons page</a>. Subscribe to our YouTube channel to receive notifications.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="container text-center fade-up">
+    <div class="section-label justify-content-center">Open Arms</div>
+    <h2 class="mb-3">Everyone Is Welcome Here</h2>
+    <p class="mb-5 mx-auto" style="max-width:480px;">No matter where you are in life's journey — whether new to faith, returning, or simply curious — GMPC has a seat with your name on it.</p>
+    <div class="d-flex flex-wrap justify-content-center gap-3">
+      <a href="about.html" class="btn-primary-gold">
+        <i data-lucide="info" width="18" height="18"></i> Learn About Us
+      </a>
+      <a href="events.html" class="btn-outline-white">
+        <i data-lucide="calendar" width="18" height="18"></i> See Upcoming Events
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4">
+        <span class="footer-brand">GMPC</span>
+        <p class="footer-tagline">Global Missionary Pentecostal Church — reaching the world with the transforming power of the Gospel of Jesus Christ.</p>
+        <div class="footer-social">
+          <a href="#" class="social-icon" aria-label="Facebook"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" class="social-icon" aria-label="YouTube"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon fill="currentColor" stroke="none" points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg></a>
+          <a href="#" class="social-icon" aria-label="Instagram"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="#" class="social-icon" aria-label="Twitter"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.7 5.5 4.2 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg></a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-2">
+        <div class="footer-heading">Quick Links</div>
+        <ul class="footer-links">
+          <li><a href="index.html"><i data-lucide="chevron-right" width="14" height="14"></i> Home</a></li>
+          <li><a href="about.html"><i data-lucide="chevron-right" width="14" height="14"></i> About Us</a></li>
+          <li><a href="ministries.html"><i data-lucide="chevron-right" width="14" height="14"></i> Ministries</a></li>
+          <li><a href="sermons.html"><i data-lucide="chevron-right" width="14" height="14"></i> Sermons</a></li>
+          <li><a href="events.html"><i data-lucide="chevron-right" width="14" height="14"></i> Events</a></li>
+          <li><a href="contact.html"><i data-lucide="chevron-right" width="14" height="14"></i> Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="footer-heading">Service Times</div>
+        <ul class="footer-links">
+          <li><a href="#"><i data-lucide="clock" width="14" height="14"></i> Sunday: 9:00 AM &amp; 4:00 PM</a></li>
+          <li><a href="#"><i data-lucide="clock" width="14" height="14"></i> Wednesday: 6:30 PM</a></li>
+          <li><a href="#"><i data-lucide="clock" width="14" height="14"></i> Friday: 7:00 PM</a></li>
+        </ul>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="footer-heading">Contact</div>
+        <ul class="footer-links">
+          <li><a href="#"><i data-lucide="map-pin" width="14" height="14"></i> Plot 45, Kampala Road, Kampala</a></li>
+          <li><a href="tel:+256700000000"><i data-lucide="phone" width="14" height="14"></i> +256 700 000 000</a></li>
+          <li><a href="mailto:info@gmpc.org"><i data-lucide="mail" width="14" height="14"></i> info@gmpc.org</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-divider d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+      <p class="footer-copy mb-0">&copy; 2025 Global Missionary Pentecostal Church. All rights reserved.</p>
+      <p class="footer-copy mb-0">Designed with <span style="color:var(--gold);">♥</span> for the Kingdom</p>
+    </div>
+  </div>
+</footer>
+
+<button id="scrollTop" aria-label="Scroll to top"><i data-lucide="chevron-up" width="22" height="22"></i></button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>lucide.createIcons();</script>
+<script src="js/script.js"></script>
+</body>
+</html>
